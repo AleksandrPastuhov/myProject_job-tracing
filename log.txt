@@ -1,0 +1,9 @@
+user alice --skills=java,js --exp=2
+user bob --skills=linux,ml --exp=2
+
+user-list
+user-list
+user-list
+user-list
+suggest alice
+user-list
